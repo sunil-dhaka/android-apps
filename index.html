@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Android Apps by Sunil Dhaka</title>
+  <meta name="description" content="A collection of 9 Android applications built with Kotlin, Jetpack Compose, and Material 3.">
+  <meta name="theme-color" content="#0b0b11">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Fraunces:opsz,wght@9..144,400;9..144,700;9..144,800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/site.css">
+</head>
+<body>
+
+  <a class="skip" href="#apps">Skip to apps</a>
+
+  <!-- Background layers -->
+  <div class="bg" aria-hidden="true">
+    <div class="bg__mesh"></div>
+    <div class="bg__grid"></div>
+    <div class="bg__grain"></div>
+  </div>
+
+  <!-- Header -->
+  <header class="top">
+    <div class="wrap top__inner">
+      <a href="./" class="top__brand">
+        <span class="top__mark" aria-hidden="true">A</span>
+        <span class="top__name">apps</span>
+        <span class="top__tag">android</span>
+      </a>
+      <nav class="top__nav">
+        <a href="#apps">Apps</a>
+        <a href="https://github.com/sunil-dhaka">GitHub</a>
+        <a href="https://sunil-dhaka.github.io">Blog</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Hero -->
+    <section class="hero hero--center">
+      <div class="wrap">
+        <p class="kicker">Kotlin. Compose. Material 3.</p>
+        <h1>
+          <span class="hero__word">Android Apps</span>
+          <span class="hero__word">from the</span>
+          <span class="hero__word mono">terminal</span>
+        </h1>
+        <p class="lede">A collection of 9 Android applications -- from AI-powered tools to minimal utilities -- all open source, built with modern Android architecture, and available as direct APK downloads.</p>
+        <div class="hero__actions">
+          <a href="#apps" class="btn btn--primary">Browse Apps</a>
+          <a href="https://github.com/sunil-dhaka" class="btn btn--ghost">GitHub</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Apps Grid -->
+    <section id="apps" class="section">
+      <div class="wrap">
+        <div class="section__head">
+          <h2>The Apps</h2>
+          <p>Each app is open source, built with Kotlin, and available for direct download.</p>
+        </div>
+
+        <div class="app-grid">
+
+          <!-- Dicta -->
+          <article class="card app-card accent-dicta">
+            <h3 class="app-card__name">Dicta</h3>
+            <p class="app-card__tagline">Offline voice transcription powered by Moonshine AI</p>
+            <div class="app-card__pills">
+              <span class="pill">Compose</span>
+              <span class="pill">ONNX Runtime</span>
+              <span class="pill">Room</span>
+              <span class="pill">Hilt</span>
+            </div>
+            <a href="./dicta/" class="app-card__link">View</a>
+          </article>
+
+          <!-- Digitizer -->
+          <article class="card app-card accent-digitizer">
+            <h3 class="app-card__name">Digitizer</h3>
+            <p class="app-card__tagline">AI-powered document scanner using Google Gemini</p>
+            <div class="app-card__pills">
+              <span class="pill">Compose</span>
+              <span class="pill">Gemini AI</span>
+              <span class="pill">Material 3</span>
+            </div>
+            <a href="./digitizer/" class="app-card__link">View</a>
+          </article>
+
+          <!-- NanoMaps -->
+          <article class="card app-card accent-nanomaps">
+            <h3 class="app-card__name">NanoMaps</h3>
+            <p class="app-card__tagline">AI street view generation from any map location</p>
+            <div class="app-card__pills">
+              <span class="pill">OSMDroid</span>
+              <span class="pill">Gemini AI</span>
+              <span class="pill">MVVM</span>
+            </div>
+            <a href="./nanomaps/" class="app-card__link">View</a>
+          </article>
+
+          <!-- RadioGarden -->
+          <article class="card app-card accent-radiogarden">
+            <h3 class="app-card__name">RadioGarden</h3>
+            <p class="app-card__tagline">Ad-free radio.garden streaming client</p>
+            <div class="app-card__pills">
+              <span class="pill">Compose</span>
+              <span class="pill">ExoPlayer</span>
+              <span class="pill">Room</span>
+            </div>
+            <a href="./radiogarden/" class="app-card__link">View</a>
+          </article>
+
+          <!-- RSSReader -->
+          <article class="card app-card accent-rssreader">
+            <h3 class="app-card__name">RSSReader</h3>
+            <p class="app-card__tagline">Modern RSS/Atom feed reader inspired by NetNewsWire</p>
+            <div class="app-card__pills">
+              <span class="pill">Compose</span>
+              <span class="pill">WorkManager</span>
+              <span class="pill">Room</span>
+              <span class="pill">Coil</span>
+            </div>
+            <a href="./rssreader/" class="app-card__link">View</a>
+          </article>
+
+          <!-- Reminder -->
+          <article class="card app-card accent-reminder">
+            <h3 class="app-card__name">Reminder</h3>
+            <p class="app-card__tagline">Interval reminders and exercise timer with precise scheduling</p>
+            <div class="app-card__pills">
+              <span class="pill">Compose</span>
+              <span class="pill">Hilt</span>
+              <span class="pill">AlarmManager</span>
+              <span class="pill">Room</span>
+            </div>
+            <a href="./reminder/" class="app-card__link">View</a>
+          </article>
+
+          <!-- RateBook -->
+          <article class="card app-card accent-ratebook">
+            <h3 class="app-card__name">RateBook</h3>
+            <p class="app-card__tagline">Inventory management for Indian shopkeepers</p>
+            <div class="app-card__pills">
+              <span class="pill">Room</span>
+              <span class="pill">Navigation</span>
+              <span class="pill">Hindi/English</span>
+            </div>
+            <a href="./ratebook/" class="app-card__link">View</a>
+          </article>
+
+          <!-- Kaleidoscope -->
+          <article class="card app-card accent-kaleidoscope">
+            <h3 class="app-card__name">Kaleidoscope</h3>
+            <p class="app-card__tagline">Symmetry drawing with real-time kaleidoscope effects</p>
+            <div class="app-card__pills">
+              <span class="pill">Compose Canvas</span>
+              <span class="pill">Material 3</span>
+              <span class="pill">Zero Permissions</span>
+            </div>
+            <a href="./kaleidoscope/" class="app-card__link">View</a>
+          </article>
+
+          <!-- SpeedDial -->
+          <article class="card app-card accent-speeddial">
+            <h3 class="app-card__name">SpeedDial</h3>
+            <p class="app-card__tagline">One-tap calling for your favorite contacts</p>
+            <div class="app-card__pills">
+              <span class="pill">Compose</span>
+              <span class="pill">Room</span>
+              <span class="pill">Material 3</span>
+            </div>
+            <a href="./speeddial/" class="app-card__link">View</a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="sitefoot">
+    <div class="wrap sitefoot__inner">
+      <div>
+        <span class="top__brand" style="display:inline-flex; margin-bottom:6px;">
+          <span class="top__mark" aria-hidden="true" style="width:18px; height:18px; font-size:10px; border-radius:6px;">A</span>
+          <span class="top__name">apps</span>
+        </span>
+        <p class="dim" style="font-size:13px;">Built by <a href="https://sunil-dhaka.github.io" style="color:var(--muted); text-decoration:underline;">Sunil Dhaka</a> &middot; MIT License</p>
+        <p class="dim" style="font-size:12px; margin-top:4px;">All apps are open source under the MIT License.</p>
+      </div>
+      <nav class="sitefoot__links">
+        <a href="https://github.com/sunil-dhaka">GitHub</a>
+        <a href="https://sunil-dhaka.github.io">Blog</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="./assets/js/site.js"></script>
+</body>
+</html>

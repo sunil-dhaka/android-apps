@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RSSReader - Modern RSS/Atom feed reader</title>
+  <meta name="description" content="A distraction-free feed reading app with intelligent feed organization, full-text search, and automatic background synchronization. OLED-optimized dark mode, Inter typeface for readability, and OPML import/export.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body class="accent-rssreader">
+
+  <!-- Background -->
+  <div class="bg" aria-hidden="true">
+    <div class="bg__mesh"></div>
+    <div class="bg__grid"></div>
+    <div class="bg__grain"></div>
+  </div>
+
+  <!-- Skip link -->
+  <a href="#main" class="skip">Skip to content</a>
+
+  <!-- Header -->
+  <header class="top">
+    <div class="wrap top__inner">
+      <a href="../" class="top__brand">
+        <span class="top__name">apps</span>
+      </a>
+      <nav class="top__nav">
+        <a href="#features">Features</a>
+        <a href="#download">Download</a>
+        <a href="https://github.com/sunil-dhaka/RSSReader" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main id="main">
+    <section class="hero hero--app">
+      <div class="wrap hero__grid">
+        <div class="hero__copy">
+          <span class="kicker">Your news. Your way.</span>
+          <h1><span class="hero__word accent">RSSReader</span></h1>
+          <p class="lede">A distraction-free feed reading app with intelligent feed organization, full-text search, and automatic background synchronization. OLED-optimized dark mode, Inter typeface for readability, and OPML import/export.</p>
+          <div style="display:flex; flex-wrap:wrap; gap:8px;">
+            <span class="pill">Compose</span>
+            <span class="pill">WorkManager</span>
+            <span class="pill">OPML</span>
+            <span class="pill">Full-Text Search</span>
+          </div>
+          <div class="hero__actions">
+            <a href="#download" class="btn btn--primary">Download APK</a>
+            <a href="https://github.com/sunil-dhaka/RSSReader" class="btn btn--ghost" target="_blank" rel="noopener">GitHub</a>
+          </div>
+          <p class="dim" style="font-size:13px; max-width:480px; line-height:1.5;">Supports share intent -- share any URL from your browser to auto-discover feeds.</p>
+        </div>
+        <div>
+          <div class="card" style="max-width:360px;">
+            <p class="mono dim" style="font-size:12px; letter-spacing:0.08em; text-transform:uppercase; margin-bottom:16px;">App Info</p>
+            <dl style="display:grid; gap:0;">
+              <div style="display:flex; justify-content:space-between; padding:12px 0; border-bottom:1px solid var(--stroke);">
+                <dt class="muted" style="font-size:14px;">Version</dt>
+                <dd class="mono" style="font-size:14px; font-weight:500;">v1.1.0</dd>
+              </div>
+              <div style="display:flex; justify-content:space-between; padding:12px 0; border-bottom:1px solid var(--stroke);">
+                <dt class="muted" style="font-size:14px;">Size</dt>
+                <dd class="mono" style="font-size:14px; font-weight:500;">23 MB</dd>
+              </div>
+              <div style="display:flex; justify-content:space-between; padding:12px 0; border-bottom:1px solid var(--stroke);">
+                <dt class="muted" style="font-size:14px;">Android</dt>
+                <dd class="mono" style="font-size:14px; font-weight:500;">8.0+ (API 26)</dd>
+              </div>
+              <div style="display:flex; justify-content:space-between; padding:12px 0;">
+                <dt class="muted" style="font-size:14px;">License</dt>
+                <dd class="mono" style="font-size:14px; font-weight:500;">MIT</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="section" id="features">
+      <div class="wrap">
+        <div class="section__head">
+          <h2>Features</h2>
+          <p>Clean feed reading with smart organization.</p>
+        </div>
+        <div class="grid grid--3">
+          <div class="card feat">
+            <div class="card__icon">//</div>
+            <h3>Smart Feeds</h3>
+            <p>Intelligent feed parsing for RSS 2.0, Atom, and JSON Feed formats. Handles malformed feeds gracefully.</p>
+          </div>
+          <div class="card feat">
+            <div class="card__icon">&gt;</div>
+            <h3>Feed Discovery</h3>
+            <p>Auto-discover feeds from any URL. Share a website link and the app finds available RSS/Atom feeds automatically.</p>
+          </div>
+          <div class="card feat">
+            <div class="card__icon">&amp;</div>
+            <h3>Folder Organization</h3>
+            <p>Group feeds into folders for a tidy reading experience. OPML import/export for easy migration between readers.</p>
+          </div>
+          <div class="card feat">
+            <div class="card__icon">#</div>
+            <h3>Clean Reader</h3>
+            <p>Distraction-free article view with the Inter typeface, optimized line length, and OLED-friendly dark mode.</p>
+          </div>
+          <div class="card feat">
+            <div class="card__icon">*</div>
+            <h3>Background Sync</h3>
+            <p>WorkManager-powered background synchronization keeps your feeds fresh without draining battery.</p>
+          </div>
+          <div class="card feat">
+            <div class="card__icon">~</div>
+            <h3>Full-Text Search</h3>
+            <p>Search across all articles with fast, full-text indexing. Find that article you half-remember in seconds.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Download -->
+    <section class="section download" id="download">
+      <div class="wrap">
+        <div class="section__head" style="text-align:center;">
+          <h2>Download</h2>
+          <p style="margin:8px auto 0;">Install directly -- no Play Store needed.</p>
+        </div>
+        <div class="download__box">
+          <a href="https://github.com/sunil-dhaka/RSSReader/releases/download/v1.1.0/app-debug.apk" class="btn btn--primary">Download APK</a>
+          <div class="download__meta">
+            <span>v1.1.0</span>
+            <span>23 MB</span>
+            <span>app-debug.apk</span>
+          </div>
+          <div style="width:100%; border-top:1px solid var(--stroke); padding-top:16px; margin-top:4px;">
+            <p class="dim mono" style="font-size:12px; text-transform:uppercase; letter-spacing:0.06em; margin-bottom:10px;">Requirements</p>
+            <p class="muted" style="font-size:14px; line-height:1.6;">Android 8.0+ (API 26)</p>
+          </div>
+          <div style="width:100%; border-top:1px solid var(--stroke); padding-top:16px; margin-top:4px;">
+            <p class="dim mono" style="font-size:12px; text-transform:uppercase; letter-spacing:0.06em; margin-bottom:10px;">Permissions</p>
+            <div style="display:flex; flex-wrap:wrap; gap:8px; justify-content:center;">
+              <span class="pill">Internet</span>
+              <span class="pill">Notifications</span>
+              <span class="pill">Boot Completed</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tech Stack -->
+    <section class="section" id="tech">
+      <div class="wrap">
+        <div class="section__head" style="text-align:center;">
+          <h2>Built With</h2>
+          <p style="margin:8px auto 0;">Modern Android architecture.</p>
+        </div>
+        <div class="tech" style="justify-content:center;">
+          <span class="pill">Kotlin</span>
+          <span class="pill">Jetpack Compose</span>
+          <span class="pill">Room</span>
+          <span class="pill">OkHttp</span>
+          <span class="pill">WorkManager</span>
+          <span class="pill">Coil</span>
+          <span class="pill">JSoup</span>
+          <span class="pill">DataStore</span>
+          <span class="pill">Material 3</span>
+          <span class="pill">Inter Font</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="sitefoot">
+    <div class="wrap sitefoot__inner">
+      <span>&copy; 2025 Sunil Dhaka</span>
+      <div class="sitefoot__links">
+        <a href="../">Back to Apps</a>
+        <a href="https://github.com/sunil-dhaka/RSSReader" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/site.js"></script>
+</body>
+</html>

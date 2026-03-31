@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kaleidoscope - Symmetry drawing with kaleidoscope effects</title>
+  <meta name="description" content="A minimalist drawing app that harnesses radial symmetry to create stunning patterns. Draw once, watch strokes mirror across 2-9 axes in real-time. Dynamic color shifting, adjustable brush sizes, and an immersive dark interface.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body class="accent-kaleidoscope">
+
+  <!-- Background -->
+  <div class="bg" aria-hidden="true">
+    <div class="bg__mesh"></div>
+    <div class="bg__grid"></div>
+    <div class="bg__grain"></div>
+  </div>
+
+  <!-- Skip link -->
+  <a href="#main" class="skip">Skip to content</a>
+
+  <!-- Header -->
+  <header class="top">
+    <div class="wrap top__inner">
+      <a href="../" class="top__brand">
+        <span class="top__name">apps</span>
+      </a>
+      <nav class="top__nav">
+        <a href="#features">Features</a>
+        <a href="#download">Download</a>
+        <a href="https://github.com/sunil-dhaka/Kaleidoscope" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main id="main">
+    <section class="hero hero--app">
+      <div class="wrap hero__grid">
+        <div class="hero__copy">
+          <span class="kicker">Draw once. Mirror everywhere.</span>
+          <h1><span class="hero__word accent">Kaleidoscope</span></h1>
+          <p class="lede">A minimalist drawing app that harnesses radial symmetry to create stunning patterns. Draw once, watch strokes mirror across 2-9 axes in real-time. Dynamic color shifting, adjustable brush sizes, and an immersive dark interface.</p>
+          <div style="display:flex; flex-wrap:wrap; gap:8px;">
+            <span class="pill">Zero Permissions</span>
+            <span class="pill">Compose Canvas</span>
+            <span class="pill">Material 3</span>
+            <span class="pill">Tiny Codebase</span>
+          </div>
+          <div class="hero__actions">
+            <a href="#download" class="btn btn--primary">Download APK</a>
+            <a href="https://github.com/sunil-dhaka/Kaleidoscope" class="btn btn--ghost" target="_blank" rel="noopener">GitHub</a>
+          </div>
+          <p class="dim" style="font-size:13px; max-width:480px; line-height:1.5;">Zero permissions required. Only 572 lines of Kotlin.</p>
+        </div>
+        <div>
+          <div class="card" style="max-width:360px;">
+            <p class="mono dim" style="font-size:12px; letter-spacing:0.08em; text-transform:uppercase; margin-bottom:16px;">App Info</p>
+            <dl style="display:grid; gap:0;">
+              <div style="display:flex; justify-content:space-between; padding:12px 0; border-bottom:1px solid var(--stroke);">
+                <dt class="muted" style="font-size:14px;">Version</dt>
+                <dd class="mono" style="font-size:14px; font-weight:500;">v1.0.0</dd>
+              </div>
+              <div style="display:flex; justify-content:space-between; padding:12px 0; border-bottom:1px solid var(--stroke);">
+                <dt class="muted" style="font-size:14px;">Size</dt>
+                <dd class="mono" style="font-size:14px; font-weight:500;">24.9 MB</dd>
+              </div>
+              <div style="display:flex; justify-content:space-between; padding:12px 0; border-bottom:1px solid var(--stroke);">
+                <dt class="muted" style="font-size:14px;">Android</dt>
+                <dd class="mono" style="font-size:14px; font-weight:500;">9.0+ (API 28)</dd>
+              </div>
+              <div style="display:flex; justify-content:space-between; padding:12px 0;">
+                <dt class="muted" style="font-size:14px;">License</dt>
+                <dd class="mono" style="font-size:14px; font-weight:500;">MIT</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="section" id="features">
+      <div class="wrap">
+        <div class="section__head">
+          <h2>Features</h2>
+          <p>Symmetry-powered drawing in a minimal package.</p>
+        </div>
+        <div class="grid grid--3">
+          <div class="card feat">
+            <div class="card__icon">//</div>
+            <h3>Radial Symmetry</h3>
+            <p>Draw once, see your stroke mirrored across 2-9 axes in real-time. Create complex patterns with a single gesture.</p>
+          </div>
+          <div class="card feat">
+            <div class="card__icon">&gt;</div>
+            <h3>Color Shifting</h3>
+            <p>Dynamic hue rotation shifts colors as you draw, creating vibrant rainbow patterns automatically.</p>
+          </div>
+          <div class="card feat">
+            <div class="card__icon">&amp;</div>
+            <h3>Adjustable Controls</h3>
+            <p>Fine-tune brush size, symmetry count, and color shift speed with intuitive sliders. Full creative control.</p>
+          </div>
+          <div class="card feat">
+            <div class="card__icon">#</div>
+            <h3>Save to Gallery</h3>
+            <p>Export your creations as PNG images directly to your device gallery via the MediaStore API.</p>
+          </div>
+          <div class="card feat">
+            <div class="card__icon">*</div>
+            <h3>Zero Permissions</h3>
+            <p>No permissions required at install. Uses scoped storage for saving -- no broad file access needed.</p>
+          </div>
+          <div class="card feat">
+            <div class="card__icon">~</div>
+            <h3>Dark Canvas</h3>
+            <p>Immersive dark interface that puts your art front and center. OLED-friendly pure black background.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Download -->
+    <section class="section download" id="download">
+      <div class="wrap">
+        <div class="section__head" style="text-align:center;">
+          <h2>Download</h2>
+          <p style="margin:8px auto 0;">Install directly -- no Play Store needed.</p>
+        </div>
+        <div class="download__box">
+          <a href="https://github.com/sunil-dhaka/Kaleidoscope/releases/download/v1.0.0/app-debug.apk" class="btn btn--primary">Download APK</a>
+          <div class="download__meta">
+            <span>v1.0.0</span>
+            <span>24.9 MB</span>
+            <span>app-debug.apk</span>
+          </div>
+          <div style="width:100%; border-top:1px solid var(--stroke); padding-top:16px; margin-top:4px;">
+            <p class="dim mono" style="font-size:12px; text-transform:uppercase; letter-spacing:0.06em; margin-bottom:10px;">Requirements</p>
+            <p class="muted" style="font-size:14px; line-height:1.6;">Android 9.0+ (API 28)</p>
+          </div>
+          <div style="width:100%; border-top:1px solid var(--stroke); padding-top:16px; margin-top:4px;">
+            <p class="dim mono" style="font-size:12px; text-transform:uppercase; letter-spacing:0.06em; margin-bottom:10px;">Permissions</p>
+            <div style="display:flex; flex-wrap:wrap; gap:8px; justify-content:center;">
+              <span class="pill">None</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tech Stack -->
+    <section class="section" id="tech">
+      <div class="wrap">
+        <div class="section__head" style="text-align:center;">
+          <h2>Built With</h2>
+          <p style="margin:8px auto 0;">Modern Android architecture.</p>
+        </div>
+        <div class="tech" style="justify-content:center;">
+          <span class="pill">Kotlin</span>
+          <span class="pill">Jetpack Compose</span>
+          <span class="pill">Canvas API</span>
+          <span class="pill">Material 3</span>
+          <span class="pill">ViewModel</span>
+          <span class="pill">MediaStore API</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="sitefoot">
+    <div class="wrap sitefoot__inner">
+      <span>&copy; 2025 Sunil Dhaka</span>
+      <div class="sitefoot__links">
+        <a href="../">Back to Apps</a>
+        <a href="https://github.com/sunil-dhaka/Kaleidoscope" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/site.js"></script>
+</body>
+</html>

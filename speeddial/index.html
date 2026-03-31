@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SpeedDial - One-tap calling for your favorite contacts</title>
+  <meta name="description" content="A streamlined speed dial app that enables instant calling with a single tap. Built with Jetpack Compose and Material 3, it provides a clean interface for managing favorite contacts with custom photos, local Room database storage, and robust ZIP-based import/export for backups.">
+  <meta name="theme-color" content="#0b0b11">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body class="accent-speeddial">
+
+  <a class="skip" href="#features">Skip to features</a>
+
+  <!-- Background layers -->
+  <div class="bg" aria-hidden="true">
+    <div class="bg__mesh"></div>
+    <div class="bg__grid"></div>
+    <div class="bg__grain"></div>
+  </div>
+
+  <!-- Header -->
+  <header class="top">
+    <div class="wrap top__inner">
+      <a href="../" class="top__brand">
+        <span class="top__mark" aria-hidden="true">S</span>
+        <span class="top__name">SpeedDial</span>
+      </a>
+      <nav class="top__nav">
+        <a href="../">All Apps</a>
+        <a href="https://github.com/sunil-dhaka/SpeedDial" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Hero -->
+    <section class="hero hero--app">
+      <div class="wrap hero__grid">
+        <div class="hero__copy">
+          <p class="kicker">Call. Instantly.</p>
+          <h1>SpeedDial</h1>
+          <p class="lede">One-tap calling for your favorite contacts</p>
+          <p class="muted">A streamlined speed dial app that enables instant calling with a single tap. Built with Jetpack Compose and Material 3, it provides a clean interface for managing favorite contacts with custom photos, local Room database storage, and robust ZIP-based import/export for backups.</p>
+          <p class="dim" style="font-size:14px;">Requires CALL_PHONE permission for direct dialing.</p>
+          <div class="hero__actions">
+            <a href="https://github.com/sunil-dhaka/SpeedDial/releases/download/v1.0.0/app-debug.apk" class="btn btn--primary">Download APK</a>
+            <a href="https://github.com/sunil-dhaka/SpeedDial" class="btn btn--ghost" target="_blank" rel="noopener">View Source</a>
+          </div>
+        </div>
+        <div>
+          <div class="card">
+            <dl class="meta-list" style="display:grid; grid-template-columns:1fr 1fr; gap:20px;">
+              <div>
+                <dt class="dim mono" style="font-size:12px;">Version</dt>
+                <dd style="font-size:15px; font-weight:600; margin-top:4px;">v1.0.0</dd>
+              </div>
+              <div>
+                <dt class="dim mono" style="font-size:12px;">Size</dt>
+                <dd style="font-size:15px; font-weight:600; margin-top:4px;">58.7 MB</dd>
+              </div>
+              <div>
+                <dt class="dim mono" style="font-size:12px;">Android</dt>
+                <dd style="font-size:15px; font-weight:600; margin-top:4px;">9.0+</dd>
+              </div>
+              <div>
+                <dt class="dim mono" style="font-size:12px;">License</dt>
+                <dd style="font-size:15px; font-weight:600; margin-top:4px;">MIT</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="section">
+      <div class="wrap">
+        <div class="section__head">
+          <h2>Features</h2>
+        </div>
+        <div class="grid grid--2">
+          <div class="card feat">
+            <h3>One-Tap Calling</h3>
+            <p>Instantly dial contacts with a single tap. No more digging through your phone's contact list.</p>
+          </div>
+          <div class="card feat">
+            <h3>Contact Photos</h3>
+            <p>Add personal photos for each contact from camera or gallery. Visual recognition at a glance.</p>
+          </div>
+          <div class="card feat">
+            <h3>ZIP Backup</h3>
+            <p>Export all contacts and photos as a ZIP archive. Import to restore on any device.</p>
+          </div>
+          <div class="card feat">
+            <h3>Local Storage</h3>
+            <p>All contacts stored locally with Room database. No cloud, no account, no internet needed.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Download -->
+    <section id="download" class="download">
+      <div class="wrap">
+        <div class="download__box">
+          <h2>Download</h2>
+          <div class="download__meta">
+            <span>app-debug.apk</span>
+            <span>58.7 MB</span>
+            <span>Android 9.0+ (API 28)</span>
+            <span>v1.0.0</span>
+          </div>
+          <div style="display:flex; gap:8px; flex-wrap:wrap; justify-content:center;">
+            <span class="pill">Phone (CALL_PHONE)</span>
+            <span class="pill">Storage</span>
+          </div>
+          <a href="https://github.com/sunil-dhaka/SpeedDial/releases/download/v1.0.0/app-debug.apk" class="btn btn--primary">Download APK</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tech Stack -->
+    <section id="tech" class="section">
+      <div class="wrap">
+        <div class="section__head">
+          <h2>Tech Stack</h2>
+        </div>
+        <div class="tech">
+          <span class="pill">Kotlin</span>
+          <span class="pill">Jetpack Compose</span>
+          <span class="pill">Room</span>
+          <span class="pill">Coil</span>
+          <span class="pill">Navigation Compose</span>
+          <span class="pill">Material 3</span>
+          <span class="pill">Coroutines</span>
+          <span class="pill">Flow</span>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="sitefoot">
+    <div class="wrap sitefoot__inner">
+      <p class="dim" style="font-size:13px;">Built by <a href="https://sunil-dhaka.github.io" style="color:var(--muted); text-decoration:underline;">Sunil Dhaka</a> &middot; MIT License</p>
+      <nav class="sitefoot__links">
+        <a href="../">All Apps</a>
+        <a href="https://github.com/sunil-dhaka/SpeedDial" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="../assets/js/site.js"></script>
+</body>
+</html>

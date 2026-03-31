@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dicta - Offline voice transcription powered by Moonshine AI</title>
+  <meta name="description" content="A modern, minimalistic Android dictation app that uses local ASR models for fully offline transcription with zero privacy concerns. Features real-time streaming transcription, multiple model options, and a clean Material You interface.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body class="accent-dicta">
+
+  <!-- Background -->
+  <div class="bg" aria-hidden="true">
+    <div class="bg__mesh"></div>
+    <div class="bg__grid"></div>
+    <div class="bg__grain"></div>
+  </div>
+
+  <!-- Skip link -->
+  <a href="#main" class="skip">Skip to content</a>
+
+  <!-- Header -->
+  <header class="top">
+    <div class="wrap top__inner">
+      <a href="../" class="top__brand">
+        <span class="top__name">apps</span>
+      </a>
+      <nav class="top__nav">
+        <a href="#features">Features</a>
+        <a href="#download">Download</a>
+        <a href="https://github.com/sunil-dhaka/Dicta" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main id="main">
+    <section class="hero hero--app">
+      <div class="wrap hero__grid">
+        <div class="hero__copy">
+          <span class="kicker">Offline AI. On your phone.</span>
+          <h1><span class="hero__word accent">Dicta</span></h1>
+          <p class="lede">A modern, minimalistic Android dictation app that uses local ASR models for fully offline transcription with zero privacy concerns. Features real-time streaming transcription, multiple model options, and a clean Material You interface.</p>
+          <div style="display:flex; flex-wrap:wrap; gap:8px;">
+            <span class="pill">Offline</span>
+            <span class="pill">Real-Time</span>
+            <span class="pill">Privacy-First</span>
+            <span class="pill">Material You</span>
+          </div>
+          <div class="hero__actions">
+            <a href="#download" class="btn btn--primary">Download APK</a>
+            <a href="https://github.com/sunil-dhaka/Dicta" class="btn btn--ghost" target="_blank" rel="noopener">GitHub</a>
+          </div>
+          <p class="dim" style="font-size:13px; max-width:480px; line-height:1.5;">Requires ARM64 device. Emulator not supported due to Moonshine engine requirements.</p>
+        </div>
+        <div>
+          <div class="card" style="max-width:360px;">
+            <p class="mono dim" style="font-size:12px; letter-spacing:0.08em; text-transform:uppercase; margin-bottom:16px;">App Info</p>
+            <dl style="display:grid; gap:0;">
+              <div style="display:flex; justify-content:space-between; padding:12px 0; border-bottom:1px solid var(--stroke);">
+                <dt class="muted" style="font-size:14px;">Version</dt>
+                <dd class="mono" style="font-size:14px; font-weight:500;">v2.0</dd>
+              </div>
+              <div style="display:flex; justify-content:space-between; padding:12px 0; border-bottom:1px solid var(--stroke);">
+                <dt class="muted" style="font-size:14px;">Size</dt>
+                <dd class="mono" style="font-size:14px; font-weight:500;">114 MB</dd>
+              </div>
+              <div style="display:flex; justify-content:space-between; padding:12px 0; border-bottom:1px solid var(--stroke);">
+                <dt class="muted" style="font-size:14px;">Android</dt>
+                <dd class="mono" style="font-size:14px; font-weight:500;">12+ (API 35)</dd>
+              </div>
+              <div style="display:flex; justify-content:space-between; padding:12px 0;">
+                <dt class="muted" style="font-size:14px;">License</dt>
+                <dd class="mono" style="font-size:14px; font-weight:500;">MIT</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="section" id="features">
+      <div class="wrap">
+        <div class="section__head">
+          <h2>Features</h2>
+          <p>On-device speech recognition with zero compromises.</p>
+        </div>
+        <div class="grid grid--3">
+          <div class="card feat">
+            <div class="card__icon">//</div>
+            <h3>Fully Offline</h3>
+            <p>All transcription happens on-device. No internet required after initial model download. Voice data never leaves your phone.</p>
+          </div>
+          <div class="card feat">
+            <div class="card__icon">&gt;</div>
+            <h3>Real-Time Streaming</h3>
+            <p>See words appear as you speak with low-latency partial results. No waiting for processing.</p>
+          </div>
+          <div class="card feat">
+            <div class="card__icon">&amp;</div>
+            <h3>Multiple Models</h3>
+            <p>Choose from 4 models: Tiny (49 MB), Small (158 MB), Medium (289 MB), Base (134 MB) -- tuned for different accuracy vs. storage needs.</p>
+          </div>
+          <div class="card feat">
+            <div class="card__icon">#</div>
+            <h3>Recording History</h3>
+            <p>Browse, search, and replay past transcriptions with timestamps and durations. Export all recordings as ZIP.</p>
+          </div>
+          <div class="card feat">
+            <div class="card__icon">*</div>
+            <h3>Material You</h3>
+            <p>Dynamic color theming that adapts to your wallpaper. Modern Material 3 design with smooth animations.</p>
+          </div>
+          <div class="card feat">
+            <div class="card__icon">~</div>
+            <h3>Privacy First</h3>
+            <p>Zero telemetry, no cloud services, no tracking. Your voice data stays entirely on your device.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Download -->
+    <section class="section download" id="download">
+      <div class="wrap">
+        <div class="section__head" style="text-align:center;">
+          <h2>Download</h2>
+          <p style="margin:8px auto 0;">Install directly -- no Play Store needed.</p>
+        </div>
+        <div class="download__box">
+          <a href="https://github.com/sunil-dhaka/Dicta/releases/download/v2.0/app-debug.apk" class="btn btn--primary">Download APK</a>
+          <div class="download__meta">
+            <span>v2.0</span>
+            <span>114 MB</span>
+            <span>app-debug.apk</span>
+          </div>
+          <div style="width:100%; border-top:1px solid var(--stroke); padding-top:16px; margin-top:4px;">
+            <p class="dim mono" style="font-size:12px; text-transform:uppercase; letter-spacing:0.06em; margin-bottom:10px;">Requirements</p>
+            <p class="muted" style="font-size:14px; line-height:1.6;">Android 12+ (API 35), ARM64 device</p>
+          </div>
+          <div style="width:100%; border-top:1px solid var(--stroke); padding-top:16px; margin-top:4px;">
+            <p class="dim mono" style="font-size:12px; text-transform:uppercase; letter-spacing:0.06em; margin-bottom:10px;">Permissions</p>
+            <div style="display:flex; flex-wrap:wrap; gap:8px; justify-content:center;">
+              <span class="pill">Microphone</span>
+              <span class="pill">Internet (model download only)</span>
+              <span class="pill">Notifications</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tech Stack -->
+    <section class="section" id="tech">
+      <div class="wrap">
+        <div class="section__head" style="text-align:center;">
+          <h2>Built With</h2>
+          <p style="margin:8px auto 0;">Modern Android architecture.</p>
+        </div>
+        <div class="tech" style="justify-content:center;">
+          <span class="pill">Kotlin</span>
+          <span class="pill">Jetpack Compose</span>
+          <span class="pill">Moonshine ASR</span>
+          <span class="pill">ONNX Runtime</span>
+          <span class="pill">Hilt</span>
+          <span class="pill">Room</span>
+          <span class="pill">DataStore</span>
+          <span class="pill">WorkManager</span>
+          <span class="pill">Material 3</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="sitefoot">
+    <div class="wrap sitefoot__inner">
+      <span>&copy; 2025 Sunil Dhaka</span>
+      <div class="sitefoot__links">
+        <a href="../">Back to Apps</a>
+        <a href="https://github.com/sunil-dhaka/Dicta" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/site.js"></script>
+</body>
+</html>

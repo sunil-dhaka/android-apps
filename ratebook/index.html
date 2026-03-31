@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RateBook - Inventory management for Indian shopkeepers</title>
+  <meta name="description" content="A comprehensive inventory management solution designed for small shop owners in India. Multi-language search (Hindi, English, Hinglish), automatic SKU generation, product photography, and complete ZIP-based backup/restore. Works entirely offline.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body class="accent-ratebook">
+
+  <!-- Background -->
+  <div class="bg" aria-hidden="true">
+    <div class="bg__mesh"></div>
+    <div class="bg__grid"></div>
+    <div class="bg__grain"></div>
+  </div>
+
+  <!-- Skip link -->
+  <a href="#main" class="skip">Skip to content</a>
+
+  <!-- Header -->
+  <header class="top">
+    <div class="wrap top__inner">
+      <a href="../" class="top__brand">
+        <span class="top__name">apps</span>
+      </a>
+      <nav class="top__nav">
+        <a href="#features">Features</a>
+        <a href="#download">Download</a>
+        <a href="https://github.com/sunil-dhaka/RateBook" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main id="main">
+    <section class="hero hero--app">
+      <div class="wrap hero__grid">
+        <div class="hero__copy">
+          <span class="kicker">Built for Indian shops.</span>
+          <h1><span class="hero__word accent">RateBook</span></h1>
+          <p class="lede">A comprehensive inventory management solution designed for small shop owners in India. Multi-language search (Hindi, English, Hinglish), automatic SKU generation, product photography, and complete ZIP-based backup/restore. Works entirely offline.</p>
+          <div style="display:flex; flex-wrap:wrap; gap:8px;">
+            <span class="pill">Hindi/English</span>
+            <span class="pill">Auto SKU</span>
+            <span class="pill">ZIP Backup</span>
+            <span class="pill">Offline</span>
+          </div>
+          <div class="hero__actions">
+            <a href="#download" class="btn btn--primary">Download APK</a>
+            <a href="https://github.com/sunil-dhaka/RateBook" class="btn btn--ghost" target="_blank" rel="noopener">GitHub</a>
+          </div>
+          <p class="dim" style="font-size:13px; max-width:480px; line-height:1.5;">Supports Hindi (Devanagari), English, and Hinglish search across all product names.</p>
+        </div>
+        <div>
+          <div class="card" style="max-width:360px;">
+            <p class="mono dim" style="font-size:12px; letter-spacing:0.08em; text-transform:uppercase; margin-bottom:16px;">App Info</p>
+            <dl style="display:grid; gap:0;">
+              <div style="display:flex; justify-content:space-between; padding:12px 0; border-bottom:1px solid var(--stroke);">
+                <dt class="muted" style="font-size:14px;">Version</dt>
+                <dd class="mono" style="font-size:14px; font-weight:500;">v1.0.0</dd>
+              </div>
+              <div style="display:flex; justify-content:space-between; padding:12px 0; border-bottom:1px solid var(--stroke);">
+                <dt class="muted" style="font-size:14px;">Size</dt>
+                <dd class="mono" style="font-size:14px; font-weight:500;">18 MB</dd>
+              </div>
+              <div style="display:flex; justify-content:space-between; padding:12px 0; border-bottom:1px solid var(--stroke);">
+                <dt class="muted" style="font-size:14px;">Android</dt>
+                <dd class="mono" style="font-size:14px; font-weight:500;">14+ (API 34)</dd>
+              </div>
+              <div style="display:flex; justify-content:space-between; padding:12px 0;">
+                <dt class="muted" style="font-size:14px;">License</dt>
+                <dd class="mono" style="font-size:14px; font-weight:500;">MIT</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="section" id="features">
+      <div class="wrap">
+        <div class="section__head">
+          <h2>Features</h2>
+          <p>Inventory management designed for Indian retail.</p>
+        </div>
+        <div class="grid grid--3">
+          <div class="card feat">
+            <div class="card__icon">//</div>
+            <h3>Multi-Language Search</h3>
+            <p>Search products in Hindi, English, or Hinglish. Devanagari script fully supported across the entire interface.</p>
+          </div>
+          <div class="card feat">
+            <div class="card__icon">&gt;</div>
+            <h3>Product Photos</h3>
+            <p>Attach photos to products using the camera. Visual inventory makes identification fast and intuitive.</p>
+          </div>
+          <div class="card feat">
+            <div class="card__icon">&amp;</div>
+            <h3>Auto SKU Generation</h3>
+            <p>Automatic SKU codes generated from product details. No manual coding needed -- just add products and go.</p>
+          </div>
+          <div class="card feat">
+            <div class="card__icon">#</div>
+            <h3>Bilingual Units</h3>
+            <p>Supports Indian measurement units (kg, packet, dozen, piece) with labels in both Hindi and English.</p>
+          </div>
+          <div class="card feat">
+            <div class="card__icon">*</div>
+            <h3>ZIP Backup</h3>
+            <p>Complete backup and restore via ZIP files. Database, photos, and settings -- everything in one portable archive.</p>
+          </div>
+          <div class="card feat">
+            <div class="card__icon">~</div>
+            <h3>Offline First</h3>
+            <p>Works entirely without internet. All data stored locally on-device with Room database. No cloud dependency.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Download -->
+    <section class="section download" id="download">
+      <div class="wrap">
+        <div class="section__head" style="text-align:center;">
+          <h2>Download</h2>
+          <p style="margin:8px auto 0;">Install directly -- no Play Store needed.</p>
+        </div>
+        <div class="download__box">
+          <a href="https://github.com/sunil-dhaka/RateBook/releases/download/v1.0.0/RateBook-v1.0.0-debug.apk" class="btn btn--primary">Download APK</a>
+          <div class="download__meta">
+            <span>v1.0.0</span>
+            <span>18 MB</span>
+            <span>RateBook-v1.0.0-debug.apk</span>
+          </div>
+          <div style="width:100%; border-top:1px solid var(--stroke); padding-top:16px; margin-top:4px;">
+            <p class="dim mono" style="font-size:12px; text-transform:uppercase; letter-spacing:0.06em; margin-bottom:10px;">Requirements</p>
+            <p class="muted" style="font-size:14px; line-height:1.6;">Android 14+ (API 34)</p>
+          </div>
+          <div style="width:100%; border-top:1px solid var(--stroke); padding-top:16px; margin-top:4px;">
+            <p class="dim mono" style="font-size:12px; text-transform:uppercase; letter-spacing:0.06em; margin-bottom:10px;">Permissions</p>
+            <div style="display:flex; flex-wrap:wrap; gap:8px; justify-content:center;">
+              <span class="pill">Camera (optional)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tech Stack -->
+    <section class="section" id="tech">
+      <div class="wrap">
+        <div class="section__head" style="text-align:center;">
+          <h2>Built With</h2>
+          <p style="margin:8px auto 0;">Modern Android architecture.</p>
+        </div>
+        <div class="tech" style="justify-content:center;">
+          <span class="pill">Kotlin</span>
+          <span class="pill">Material 3</span>
+          <span class="pill">Room</span>
+          <span class="pill">Navigation Component</span>
+          <span class="pill">Coil</span>
+          <span class="pill">Coroutines</span>
+          <span class="pill">StateFlow</span>
+          <span class="pill">kotlinx.serialization</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="sitefoot">
+    <div class="wrap sitefoot__inner">
+      <span>&copy; 2025 Sunil Dhaka</span>
+      <div class="sitefoot__links">
+        <a href="../">Back to Apps</a>
+        <a href="https://github.com/sunil-dhaka/RateBook" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/site.js"></script>
+</body>
+</html>

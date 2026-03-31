@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reminder -- Interval reminders and exercise timer</title>
+  <meta name="description" content="A dual-purpose timing app combining configurable interval reminders with a workout timer. Features day-of-week scheduling, quiet hours, exercise presets, an 8-sound library with custom audio import, and precise AlarmManager scheduling that survives app kill and device reboot.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Fraunces:opsz,wght@9..144,400;9..144,700;9..144,800&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body class="accent-reminder">
+
+  <!-- Background layers -->
+  <div class="bg" aria-hidden="true">
+    <div class="bg__mesh"></div>
+    <div class="bg__grid"></div>
+    <div class="bg__grain"></div>
+  </div>
+
+  <!-- Skip link -->
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- Header -->
+  <header class="top">
+    <div class="wrap top__inner">
+      <a href="../" class="top__brand">
+        <span class="top__mark">R</span>
+        <span class="top__name">Reminder</span>
+        <span class="top__tag">v1.1</span>
+      </a>
+      <nav class="top__nav">
+        <a href="#features">Features</a>
+        <a href="#tech">Stack</a>
+        <a href="#download">Download</a>
+        <a href="https://github.com/sunil-dhaka/Reminder">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main content -->
+  <main id="main">
+
+    <!-- Hero -->
+    <section class="hero hero--app">
+      <div class="wrap hero__grid">
+        <div class="hero__copy">
+          <span class="kicker">Precise. Reliable. Tiny.</span>
+          <h1>
+            <span class="hero__word">Interval </span>
+            <span class="hero__word">reminders </span>
+            <span class="hero__word">and </span>
+            <span class="hero__word">exercise </span>
+            <span class="hero__word">timer </span>
+            <span class="hero__word">with </span>
+            <span class="hero__word accent">precise </span>
+            <span class="hero__word accent">scheduling</span>
+          </h1>
+          <p class="lede">A dual-purpose timing app combining configurable interval reminders with a workout timer. Features day-of-week scheduling, quiet hours, exercise presets, an 8-sound library with custom audio import, and precise AlarmManager scheduling that survives app kill and device reboot.</p>
+          <p class="lede" style="font-size: 0.9rem; font-style: italic;">Uses AlarmManager for exact timing -- WorkManager cannot guarantee this level of precision.</p>
+          <div class="hero__actions">
+            <a href="https://github.com/sunil-dhaka/Reminder/releases/download/v1.1/app-release.apk" class="btn btn--primary">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              Download APK
+            </a>
+            <a href="https://github.com/sunil-dhaka/Reminder" class="btn btn--ghost">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+              Source Code
+            </a>
+          </div>
+        </div>
+        <div class="screenshots">
+          <div class="phone-frame phone-frame--placeholder"></div>
+          <div class="phone-frame phone-frame--placeholder"></div>
+          <div class="phone-frame phone-frame--placeholder"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="section">
+      <div class="wrap">
+        <div class="section__head">
+          <h2>Features</h2>
+          <p>Everything you need for precise interval timing and structured exercise sessions.</p>
+        </div>
+        <div class="grid grid--3">
+          <div class="card feat">
+            <div class="card__icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <h3>Precise Scheduling</h3>
+            <p>AlarmManager chain-scheduling for exact intervals from 1 second to 23h 59m. Survives app kill and device reboot.</p>
+          </div>
+          <div class="card feat">
+            <div class="card__icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            </div>
+            <h3>Exercise Timer</h3>
+            <p>Work/rest intervals with circular countdown, configurable sets (1-99), and sound cues at phase transitions.</p>
+          </div>
+          <div class="card feat">
+            <div class="card__icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/><line x1="1" y1="1" x2="23" y2="1" stroke="none"/><path d="M21 12l-2-2m0 4l2-2" opacity="0"/></svg>
+            </div>
+            <h3>Quiet Hours</h3>
+            <p>Set start and end times for automatic reminder pausing. No interruptions during sleep or meetings.</p>
+          </div>
+          <div class="card feat">
+            <div class="card__icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+            </div>
+            <h3>Sound Library</h3>
+            <p>8 built-in sounds (Chime, Bell, Ding, Gong, Whistle, Beep) plus custom audio file import with preview playback.</p>
+          </div>
+          <div class="card feat">
+            <div class="card__icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"/><polyline points="17 21 17 13 7 13 7 21"/><polyline points="7 3 7 8 15 8"/></svg>
+            </div>
+            <h3>Exercise Presets</h3>
+            <p>Save and instantly load named exercise configurations. One tap to start your routine.</p>
+          </div>
+          <div class="card feat">
+            <div class="card__icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.24 12.24a6 6 0 0 0-8.49-8.49L5 10.5V19h8.5z"/><line x1="16" y1="8" x2="2" y2="22"/><line x1="17.5" y1="15" x2="9" y2="15"/></svg>
+            </div>
+            <h3>Tiny Build</h3>
+            <p>Only 2.84 MB after R8 optimization (from 59 MB unminified). Dynamic Material 3 colors with system theme integration.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Permissions -->
+    <section class="section">
+      <div class="wrap">
+        <div class="section__head">
+          <h2>Permissions</h2>
+          <p>Minimal permissions required for reliable alarm scheduling and background operation.</p>
+        </div>
+        <div class="grid grid--2">
+          <div class="card block">
+            <pre>Exact Alarm          Schedule precise AlarmManager alarms
+Notifications        Show reminder and timer alerts
+Wake Lock            Keep CPU active during alarm delivery
+Foreground Service   Run exercise timer in foreground
+Boot Completed       Reschedule alarms after device reboot</pre>
+          </div>
+          <div class="steps">
+            <div class="step">
+              <div class="step__body">
+                <h3>Install the APK</h3>
+                <p>Download the 2.84 MB release and allow installation from unknown sources when prompted.</p>
+              </div>
+            </div>
+            <div class="step">
+              <div class="step__body">
+                <h3>Grant alarm permission</h3>
+                <p>Android 12+ requires explicit exact alarm permission. The app will guide you to the system settings screen.</p>
+              </div>
+            </div>
+            <div class="step">
+              <div class="step__body">
+                <h3>Configure and start</h3>
+                <p>Set your interval, choose a sound, pick active days, and tap start. Reminders persist across app kills and reboots.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tech stack -->
+    <section id="tech" class="section">
+      <div class="wrap">
+        <div class="section__head">
+          <h2>Tech Stack</h2>
+          <p>Built with modern Android tooling for reliability and a small footprint.</p>
+        </div>
+        <div class="tech">
+          <span class="pill">Kotlin</span>
+          <span class="pill">Jetpack Compose</span>
+          <span class="pill">Hilt</span>
+          <span class="pill">Room</span>
+          <span class="pill">DataStore</span>
+          <span class="pill">AlarmManager</span>
+          <span class="pill">SoundPool</span>
+          <span class="pill">MediaPlayer</span>
+          <span class="pill">Foreground Services</span>
+          <span class="pill">Material 3</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Download -->
+    <section id="download" class="download">
+      <div class="wrap">
+        <div class="download__box">
+          <h2>Get Reminder</h2>
+          <div class="download__meta">
+            <span>v1.1</span>
+            <span>2.84 MB</span>
+            <span>Android 16+</span>
+            <span>MIT License</span>
+          </div>
+          <a href="https://github.com/sunil-dhaka/Reminder/releases/download/v1.1/app-release.apk" class="btn btn--primary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Download APK
+          </a>
+          <span class="download__req">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+            Requires Android 16 (API 36) or higher
+          </span>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="sitefoot">
+    <div class="wrap sitefoot__inner">
+      <span>Sunil Dhaka</span>
+      <div class="sitefoot__links">
+        <a href="../">All Apps</a>
+        <a href="https://github.com/sunil-dhaka/Reminder">GitHub</a>
+        <a href="https://github.com/sunil-dhaka">Profile</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/site.js"></script>
+</body>
+</html>

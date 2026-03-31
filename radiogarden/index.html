@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RadioGarden - Ad-free radio.garden streaming client</title>
+  <meta name="description" content="A minimal, distraction-free Android app for streaming radio stations from around the world via radio.garden. Dark theme with warm amber accents, seamless background playback, and a persistent library of your favorite stations -- all without ads.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body class="accent-radiogarden">
+
+  <!-- Background -->
+  <div class="bg" aria-hidden="true">
+    <div class="bg__mesh"></div>
+    <div class="bg__grid"></div>
+    <div class="bg__grain"></div>
+  </div>
+
+  <!-- Skip link -->
+  <a href="#main" class="skip">Skip to content</a>
+
+  <!-- Header -->
+  <header class="top">
+    <div class="wrap top__inner">
+      <a href="../" class="top__brand">
+        <span class="top__name">apps</span>
+      </a>
+      <nav class="top__nav">
+        <a href="#features">Features</a>
+        <a href="#download">Download</a>
+        <a href="https://github.com/sunil-dhaka/RadioGarden" target="_blank" rel="noopener">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main id="main">
+    <section class="hero hero--app">
+      <div class="wrap hero__grid">
+        <div class="hero__copy">
+          <span class="kicker">World radio. Zero ads.</span>
+          <h1><span class="hero__word accent">RadioGarden</span></h1>
+          <p class="lede">A minimal, distraction-free Android app for streaming radio stations from around the world via radio.garden. Dark theme with warm amber accents, seamless background playback, and a persistent library of your favorite stations -- all without ads.</p>
+          <div style="display:flex; flex-wrap:wrap; gap:8px;">
+            <span class="pill">Ad-Free</span>
+            <span class="pill">Background Playback</span>
+            <span class="pill">Dark Theme</span>
+            <span class="pill">Tiny</span>
+          </div>
+          <div class="hero__actions">
+            <a href="#download" class="btn btn--primary">Download APK</a>
+            <a href="https://github.com/sunil-dhaka/RadioGarden" class="btn btn--ghost" target="_blank" rel="noopener">GitHub</a>
+          </div>
+          <p class="dim" style="font-size:13px; max-width:480px; line-height:1.5;">Pre-loaded with Radio Aashiqanaa (Kanpur) and Marwar Radio (Pali).</p>
+        </div>
+        <div>
+          <div class="card" style="max-width:360px;">
+            <p class="mono dim" style="font-size:12px; letter-spacing:0.08em; text-transform:uppercase; margin-bottom:16px;">App Info</p>
+            <dl style="display:grid; gap:0;">
+              <div style="display:flex; justify-content:space-between; padding:12px 0; border-bottom:1px solid var(--stroke);">
+                <dt class="muted" style="font-size:14px;">Version</dt>
+                <dd class="mono" style="font-size:14px; font-weight:500;">v1.2.0</dd>
+              </div>
+              <div style="display:flex; justify-content:space-between; padding:12px 0; border-bottom:1px solid var(--stroke);">
+                <dt class="muted" style="font-size:14px;">Size</dt>
+                <dd class="mono" style="font-size:14px; font-weight:500;">2.86 MB</dd>
+              </div>
+              <div style="display:flex; justify-content:space-between; padding:12px 0; border-bottom:1px solid var(--stroke);">
+                <dt class="muted" style="font-size:14px;">Android</dt>
+                <dd class="mono" style="font-size:14px; font-weight:500;">8.0+ (API 26)</dd>
+              </div>
+              <div style="display:flex; justify-content:space-between; padding:12px 0;">
+                <dt class="muted" style="font-size:14px;">License</dt>
+                <dd class="mono" style="font-size:14px; font-weight:500;">MIT</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="section" id="features">
+      <div class="wrap">
+        <div class="section__head">
+          <h2>Features</h2>
+          <p>World radio streaming without the clutter.</p>
+        </div>
+        <div class="grid grid--3">
+          <div class="card feat">
+            <div class="card__icon">//</div>
+            <h3>Global Radio</h3>
+            <p>Stream thousands of radio stations from around the world via the radio.garden network. Discover new music and cultures.</p>
+          </div>
+          <div class="card feat">
+            <div class="card__icon">&gt;</div>
+            <h3>Background Playback</h3>
+            <p>Music keeps playing when you switch apps or lock your screen. Foreground service with persistent notification controls.</p>
+          </div>
+          <div class="card feat">
+            <div class="card__icon">&amp;</div>
+            <h3>Station Library</h3>
+            <p>Save your favorite stations to a persistent local library powered by Room. Quick access to the stations you love.</p>
+          </div>
+          <div class="card feat">
+            <div class="card__icon">#</div>
+            <h3>Audio Focus</h3>
+            <p>Properly handles audio focus -- pauses for calls, navigation, and other apps. Resumes automatically when ready.</p>
+          </div>
+          <div class="card feat">
+            <div class="card__icon">*</div>
+            <h3>Dark Theme</h3>
+            <p>OLED-friendly dark interface with warm amber accents. Easy on the eyes during late-night listening sessions.</p>
+          </div>
+          <div class="card feat">
+            <div class="card__icon">~</div>
+            <h3>Tiny Footprint</h3>
+            <p>Under 3 MB installed. No bloat, no ads, no tracking. Just radio.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Download -->
+    <section class="section download" id="download">
+      <div class="wrap">
+        <div class="section__head" style="text-align:center;">
+          <h2>Download</h2>
+          <p style="margin:8px auto 0;">Install directly -- no Play Store needed.</p>
+        </div>
+        <div class="download__box">
+          <a href="https://github.com/sunil-dhaka/RadioGarden/releases/download/v1.2.0/app-release.apk" class="btn btn--primary">Download APK</a>
+          <div class="download__meta">
+            <span>v1.2.0</span>
+            <span>2.86 MB</span>
+            <span>app-release.apk</span>
+          </div>
+          <div style="width:100%; border-top:1px solid var(--stroke); padding-top:16px; margin-top:4px;">
+            <p class="dim mono" style="font-size:12px; text-transform:uppercase; letter-spacing:0.06em; margin-bottom:10px;">Requirements</p>
+            <p class="muted" style="font-size:14px; line-height:1.6;">Android 8.0+ (API 26)</p>
+          </div>
+          <div style="width:100%; border-top:1px solid var(--stroke); padding-top:16px; margin-top:4px;">
+            <p class="dim mono" style="font-size:12px; text-transform:uppercase; letter-spacing:0.06em; margin-bottom:10px;">Permissions</p>
+            <div style="display:flex; flex-wrap:wrap; gap:8px; justify-content:center;">
+              <span class="pill">Internet</span>
+              <span class="pill">Foreground Service</span>
+              <span class="pill">Notifications</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tech Stack -->
+    <section class="section" id="tech">
+      <div class="wrap">
+        <div class="section__head" style="text-align:center;">
+          <h2>Built With</h2>
+          <p style="margin:8px auto 0;">Modern Android architecture.</p>
+        </div>
+        <div class="tech" style="justify-content:center;">
+          <span class="pill">Kotlin</span>
+          <span class="pill">Jetpack Compose</span>
+          <span class="pill">Media3 ExoPlayer</span>
+          <span class="pill">Room</span>
+          <span class="pill">DataStore</span>
+          <span class="pill">OkHttp</span>
+          <span class="pill">kotlinx.serialization</span>
+          <span class="pill">Material 3</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="sitefoot">
+    <div class="wrap sitefoot__inner">
+      <span>&copy; 2025 Sunil Dhaka</span>
+      <div class="sitefoot__links">
+        <a href="../">Back to Apps</a>
+        <a href="https://github.com/sunil-dhaka/RadioGarden" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/site.js"></script>
+</body>
+</html>
